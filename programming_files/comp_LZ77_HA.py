@@ -5,8 +5,8 @@ import math
 import os
 
 # Создаем директории, если они не существуют
-compressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/compressed files/LZ77+HA"
-decompressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/decompressed files/LZ77+HA"
+compressed_dir = "/compressed files/LZ77+HA"
+decompressed_dir = "/decompressed files/LZ77+HA"
 
 os.makedirs(compressed_dir, exist_ok=True)
 os.makedirs(decompressed_dir, exist_ok=True)

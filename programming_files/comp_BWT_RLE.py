@@ -3,8 +3,8 @@ import math
 import os
 
 # Создаем директории, если они не существуют
-compressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/compressed files/BWT+RLE"
-decompressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/decompressed files/BWT+RLE"
+compressed_dir = "/compressed files/BWT+RLE"
+decompressed_dir = "/decompressed files/BWT+RLE"
 
 os.makedirs(compressed_dir, exist_ok=True)
 os.makedirs(decompressed_dir, exist_ok=True)
@@ -231,7 +231,7 @@ def check_files_match(file1, file2):
 
 # Список файлов для обработки
 file_paths = [
-            "Это я - твой единственный зритель..txt",
+            "И узнаешь ты..txt",
             "bw_image.raw",
             "color_image.raw",
             "gray_image.raw",

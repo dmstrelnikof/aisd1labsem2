@@ -397,7 +397,7 @@ def deserialize_huffman_codes(code_bytes):
 
 # Список файлов для обработки
 file_paths = [
-    "Это я - твой единственный зритель..txt",
+    "И узнаешь ты..txt",
     "bw_image.raw",
     "color_image.raw",
     "gray_image.raw",

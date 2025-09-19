@@ -83,8 +83,8 @@ algorithms = [
 ]
 
 # Создаем базовые директории
-base_compressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/compressed files"
-base_decompressed_dir = "C:/Users/alexe/Desktop/uni/сем4/aicd1/decompressed files"
+base_compressed_dir = "/compressed files"
+base_decompressed_dir = "/decompressed files"
 
 # Создаем директории для каждого алгоритма
 for algo in algorithms:
